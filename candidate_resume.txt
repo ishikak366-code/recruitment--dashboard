@@ -1,0 +1,29 @@
+Name: Priya Sharma
+Email: priya.sharma@email.com
+Phone: +91 98xxxxxxxx
+
+Professional Summary:
+Data Analyst with 3 years of experience in retail analytics. Skilled in SQL, Python (pandas), and Power BI. Proven track record of building dashboards that improved category sales decisions.
+
+Experience:
+Data Analyst | RetailCo, Bangalore
+Jan 2022 - Present
+- Built Power BI dashboards tracking weekly sales and promotions
+- Wrote complex SQL queries to aggregate transactional and customer data
+- Automated monthly reporting reducing time-to-report by 40%
+- Conducted cohort analysis and presented insights to senior stakeholders
+
+Junior Data Analyst | InsightsLab, Bangalore
+Jul 2020 - Dec 2021
+- Cleaned and merged multiple data sources using Python
+- Supported A/B testing and experimental analysis
+
+Education:
+B.Sc. Mathematics, Indian Institute of Science, Bangalore (2016 - 2019)
+
+Skills:
+SQL, Python, Pandas, Power BI, Tableau (basic), Excel, Data Visualization, A/B Testing
+
+Certifications:
+- SQL Certification — DataCamp
+- Power BI Fundamentals — Coursera

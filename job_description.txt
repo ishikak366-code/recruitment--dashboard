@@ -1,0 +1,28 @@
+Job Title: Data Analyst
+Location: Remote / Bangalore, India
+Employment Type: Full-time
+Reporting To: Head of Analytics
+
+Role Summary:
+We are seeking a Data Analyst to turn data into actionable insights. The ideal candidate will analyze large datasets, build dashboards and support cross-functional stakeholders with reporting.
+
+Responsibilities:
+- Analyze business metrics and KPIs; produce weekly/monthly reports
+- Build and maintain dashboards in Power BI / Tableau
+- Clean, transform and model data from multiple sources
+- Work with stakeholders to define requirements and deliver insights
+- Support ad-hoc data requests and present findings
+
+Required Qualifications:
+- 2+ years experience as a Data Analyst or similar role
+- Strong SQL skills (writing complex queries)
+- Experience with Python (pandas) or R for data analysis
+- Experience building dashboards (Power BI / Tableau)
+- Bachelor's degree in Statistics, Computer Science, Economics, or related field
+
+Preferred:
+- Knowledge of ETL tools and data warehousing
+- Advanced Excel skills
+- Experience with A/B testing
+
+Skills (comma-separated): SQL, Python, Pandas, Power BI, Tableau, Excel, Data Visualization, Statistics, ETL

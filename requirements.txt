@@ -1,0 +1,8 @@
+streamlit
+phidata
+groq
+google-search-results
+plotly
+spacy
+pdfplumber
+python-docx
